@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.milkycloud.lobbybridge.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["NetworkRegistryMixin", "ClientCommonPacketListenerImplMixin", "ClientPacketListenerMixin", "MinecraftMixin", "RecipeBookSettingsMixin", "PacketDecoderMixin", "IdMapperMixin", "MappedRegistryMixin", "RecipeBookSettingsAccessor", "SynchedEntityDataMixin", "LocalPlayerMixin", "RegistryDataLoaderMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
