@@ -4,7 +4,7 @@ license = "All rights reserved"
 
 [[mods]]
 modId = "vanilla_gateway_neoforge"
-version = "0.4.3-rc1"
+version = "0.4.3-rc3"
 displayName = "Vanilla Gateway for NeoForge"
 description = "Lets the NeoForge client join allowlisted vanilla lobby servers."
 authors = "milkycloud-dev"

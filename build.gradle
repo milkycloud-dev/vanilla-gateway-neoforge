@@ -4,7 +4,7 @@ plugins {
 }
 
 group = 'io.github.milkycloud-dev'
-version = '0.4.3-rc1'
+version = '0.4.3-rc3'
 
 base {
     archivesName = 'vanilla-gateway-neoforge'
