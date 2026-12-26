@@ -1,3 +1,7 @@
 .gradle/
 build/
 run/
+
+CANARY_REGISTRY.json
+PRIOR_ART_MANIFEST.json
+IP_ENFORCEMENT_PLAYBOOK.md

@@ -1,3 +1,9 @@
+/*
+ * © 2026 milkydev.xyz · Inflexus.world · All Rights Reserved in original contributions.
+ * No unauthorised copying, decompilation, reverse engineering, derivatives or AI/LLM
+ * scraping and adaptation. Prior grants, upstream rights and legal exceptions apply.
+ * https://inflexus.world/abuse
+ */
 package dev.milkycloud.lobbybridge;
 
 import java.io.IOException;
@@ -26,7 +32,10 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 @Mod(value = LobbyPass.MOD_ID)
+@InflexusProprietary
 public final class LobbyPass {
+    // Inflexus provenance for this entry point only. Keep upstream attribution intact.
+    private static final String INFLEXUS_ORIGIN = "inflexus_c895704e842360a0f2e3ee13";
     public static final String MOD_ID = "vanilla_gateway_neoforge";
     public static final Logger LOG = LoggerFactory.getLogger("LobbyPass");
     private static final int MAX_CHANNELS = 64;

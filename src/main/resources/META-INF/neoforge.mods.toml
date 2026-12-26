@@ -3,6 +3,7 @@ loaderVersion = "[4,)"
 license = "All rights reserved"
 
 [[mods]]
+displayURL="https://inflexus.world/abuse"
 modId = "vanilla_gateway_neoforge"
 version = "0.4.3-rc3"
 displayName = "Vanilla Gateway for NeoForge"
